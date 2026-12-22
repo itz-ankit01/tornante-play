@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "generated": "2026-12-21T21:42:12.133Z",
+  "owner": "dressing",
+  "budget": {
+    "firstLoadMaxBytes": 12582912,
+    "external": {}
+  },
+  "textures": {
+    "marble_cliff_03/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/marble_cliff_03/marble_cliff_03_diff_1k.webp",
+        "bytes": 215960,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/marble_cliff_03/marble_cliff_03_diff_2k.webp",
+        "bytes": 705906,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "marble_cliff_03/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/marble_cliff_03/marble_cliff_03_nor_1k.jpg",
+        "bytes": 313383,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/marble_cliff_03/marble_cliff_03_nor_2k.jpg",
+        "bytes": 996012,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "marble_cliff_03/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/marble_cliff_03/marble_cliff_03_aoh_1k.jpg",
+        "bytes": 65439,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/marble_cliff_03/marble_cliff_03_aoh_2k.jpg",
+        "bytes": 188198,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "cliff_side/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/cliff_side/cliff_side_diff_1k.webp",
+        "bytes": 191126,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/cliff_side/cliff_side_diff_2k.webp",
+        "bytes": 834114,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "cliff_side/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/cliff_side/cliff_side_nor_1k.jpg",
+        "bytes": 330877,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/cliff_side/cliff_side_nor_2k.jpg",
+        "bytes": 1211905,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "broken_wall/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/broken_wall/broken_wall_diff_1k.webp",
+        "bytes": 272418,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/broken_wall/broken_wall_diff_2k.webp",
+        "bytes": 1071846,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "broken_wall/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/broken_wall/broken_wall_nor_1k.jpg",
+        "bytes": 449948,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/broken_wall/broken_wall_nor_2k.jpg",
+        "bytes": 1751065,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "broken_wall/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/broken_wall/broken_wall_aoh_1k.jpg",
+        "bytes": 79844,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/broken_wall/broken_wall_aoh_2k.jpg",
+        "bytes": 232310,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "castle_wall_slates/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/castle_wall_slates/castle_wall_slates_diff_1k.webp",
+        "bytes": 249208,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/castle_wall_slates/castle_wall_slates_diff_2k.webp",
+        "bytes": 1019320,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "castle_wall_slates/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/castle_wall_slates/castle_wall_slates_nor_1k.jpg",
+        "bytes": 505525,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/castle_wall_slates/castle_wall_slates_nor_2k.jpg",
+        "bytes": 2308837,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "castle_wall_slates/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/castle_wall_slates/castle_wall_slates_aoh_1k.jpg",
+        "bytes": 78687,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/castle_wall_slates/castle_wall_slates_aoh_2k.jpg",
+        "bytes": 270378,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "large_sandstone_blocks_01/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/large_sandstone_blocks_01/large_sandstone_blocks_01_diff_1k.webp",
+        "bytes": 235734,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/large_sandstone_blocks_01/large_sandstone_blocks_01_diff_2k.webp",
+        "bytes": 1021846,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "large_sandstone_blocks_01/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/large_sandstone_blocks_01/large_sandstone_blocks_01_nor_1k.jpg",
+        "bytes": 365853,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/large_sandstone_blocks_01/large_sandstone_blocks_01_nor_2k.jpg",
+        "bytes": 1901222,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "large_sandstone_blocks_01/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/large_sandstone_blocks_01/large_sandstone_blocks_01_aoh_1k.jpg",
+        "bytes": 56561,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/large_sandstone_blocks_01/large_sandstone_blocks_01_aoh_2k.jpg",
+        "bytes": 232711,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "dirty_concrete/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dirty_concrete/dirty_concrete_diff_1k.webp",
+        "bytes": 283576,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/dirty_concrete/dirty_concrete_diff_2k.webp",
+        "bytes": 1432606,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "dirty_concrete/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dirty_concrete/dirty_concrete_nor_1k.jpg",
+        "bytes": 398692,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/dirty_concrete/dirty_concrete_nor_2k.jpg",
+        "bytes": 2154001,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gravel_floor_02/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/gravel_floor_02/gravel_floor_02_diff_1k.webp",
+        "bytes": 424968,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/gravel_floor_02/gravel_floor_02_diff_2k.webp",
+        "bytes": 1685646,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gravel_floor_02/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/gravel_floor_02/gravel_floor_02_nor_1k.jpg",
+        "bytes": 804776,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/gravel_floor_02/gravel_floor_02_nor_2k.jpg",
+        "bytes": 3369959,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gravel_floor_02/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/gravel_floor_02/gravel_floor_02_aoh_1k.jpg",
+        "bytes": 152827,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/gravel_floor_02/gravel_floor_02_aoh_2k.jpg",
+        "bytes": 628586,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "rocky_trail/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/rocky_trail/rocky_trail_diff_1k.webp",
+        "bytes": 328458,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/rocky_trail/rocky_trail_diff_2k.webp",
+        "bytes": 1354046,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "rocky_trail/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/rocky_trail/rocky_trail_nor_1k.jpg",
+        "bytes": 647444,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/rocky_trail/rocky_trail_nor_2k.jpg",
+        "bytes": 2930033,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "rocky_trail/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/rocky_trail/rocky_trail_aoh_1k.jpg",
+        "bytes": 134406,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/rocky_trail/rocky_trail_aoh_2k.jpg",
+        "bytes": 442981,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "dry_decay_leaves/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_diff_1k.webp",
+        "bytes": 124370,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_diff_2k.webp",
+        "bytes": 537360,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "dry_decay_leaves/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_nor_1k.jpg",
+        "bytes": 349337,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_nor_2k.jpg",
+        "bytes": 1439243,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "dry_decay_leaves/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_aoh_1k.jpg",
+        "bytes": 114027,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_aoh_2k.jpg",
+        "bytes": 355217,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "dry_branches_medium_01/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dry_branches_medium_01/dry_branches_medium_01_diff_512.webp",
+        "bytes": 53016,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/dry_branches_medium_01/dry_branches_medium_01_diff_1k.webp",
+        "bytes": 169780,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "dry_branches_medium_01/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/dry_branches_medium_01/dry_branches_medium_01_nor_512.jpg",
+        "bytes": 160948,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/dry_branches_medium_01/dry_branches_medium_01_nor_1k.jpg",
+        "bytes": 531040,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "atlas/foliage": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "atlas/foliage_1k.webp",
+        "bytes": 186030,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "atlas/foliage_2k.webp",
+        "bytes": 517192,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "atlas/foliage_nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "atlas/foliage_nor_1k.jpg",
+        "bytes": 146841,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "atlas/foliage_nor_2k.jpg",
+        "bytes": 532268,
+        "width": 2048,
+        "height": 2048
+      }
+    }
+  },
+  "hdr": {},
+  "gltf": {},
+  "models": {
+    "dry_branches_medium_01": {
+      "module": "src/dressing/elements/branch-data.ts",
+      "textures": [
+        "dry_branches_medium_01/diff",
+        "dry_branches_medium_01/nor"
+      ]
+    }
+  },
+  "tiles": {
+    "marble_cliff_03": 5.75,
+    "cliff_side": 1.83,
+    "broken_wall": 3,
+    "castle_wall_slates": 2.5,
+    "large_sandstone_blocks_01": 3,
+    "dirty_concrete": 3,
+    "gravel_floor_02": 2,
+    "rocky_trail": 2,
+    "dry_decay_leaves": 2
+  },
+  "atlas": {
+    "foliage": {
+      "layout": "atlas/foliage_layout.json",
+      "grid": 4,
+      "cells": [
+        [
+          "ivy_patch_a",
+          "ivy_patch_b",
+          "ivy_strand_a",
+          "ivy_strand_b"
+        ],
+        [
+          "grass_a",
+          "grass_b",
+          "grass_seed",
+          "grass_dry"
+        ],
+        [
+          "litter_a",
+          "litter_b",
+          "litter_few",
+          "litter_sparse"
+        ],
+        [
+          "leaf_a",
+          "leaf_b",
+          "leaf_c",
+          "twigs"
+        ]
+      ]
+    }
+  },
+  "firstLoadBytes": 7720279,
+  "streamedBytes": 31825628
+}

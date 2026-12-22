@@ -1,0 +1,37 @@
+{
+  "size": 2048,
+  "grid": 4,
+  "cells": [
+    [
+      "ivy_patch_a",
+      "ivy_patch_b",
+      "ivy_strand_a",
+      "ivy_strand_b"
+    ],
+    [
+      "grass_a",
+      "grass_b",
+      "grass_seed",
+      "grass_dry"
+    ],
+    [
+      "litter_a",
+      "litter_b",
+      "litter_few",
+      "litter_sparse"
+    ],
+    [
+      "leaf_a",
+      "leaf_b",
+      "leaf_c",
+      "twigs"
+    ]
+  ],
+  "sprites": {
+    "ivy": 6,
+    "leaves": 6,
+    "blades": 9,
+    "heads": 4
+  },
+  "seed": 20261221
+}

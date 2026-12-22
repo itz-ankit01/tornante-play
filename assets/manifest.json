@@ -1,0 +1,3408 @@
+{
+  "version": 1,
+  "generated": "2026-12-21T17:11:26.716Z",
+  "budget": {
+    "firstLoadMaxBytes": 26214400,
+    "external": {
+      "js": 921600,
+      "wasm": 1655246
+    },
+    "firstLoadTotalWithExternal": 23764764
+  },
+  "textures": {
+    "clean_asphalt/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/clean_asphalt/clean_asphalt_diff_1k.webp",
+        "bytes": 168208,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/clean_asphalt/clean_asphalt_diff_2k.webp",
+        "bytes": 1175462,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "clean_asphalt/nr": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/clean_asphalt/clean_asphalt_nr_1k.jpg",
+        "bytes": 117988,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/clean_asphalt/clean_asphalt_nr_2k.jpg",
+        "bytes": 1793798,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "dry_decay_leaves/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_diff_1k.webp",
+        "bytes": 145892,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_diff_2k.webp",
+        "bytes": 604756,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "dry_decay_leaves/nao": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_nao_1k.jpg",
+        "bytes": 480736,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/dry_decay_leaves/dry_decay_leaves_nao_2k.jpg",
+        "bytes": 2025353,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "leaves_forest_ground/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/leaves_forest_ground/leaves_forest_ground_diff_1k.webp",
+        "bytes": 375916,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/leaves_forest_ground/leaves_forest_ground_diff_2k.webp",
+        "bytes": 1523546,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "leaves_forest_ground/nao": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/leaves_forest_ground/leaves_forest_ground_nao_1k.jpg",
+        "bytes": 760024,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/leaves_forest_ground/leaves_forest_ground_nao_2k.jpg",
+        "bytes": 3370534,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "leafy_grass/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/leafy_grass/leafy_grass_diff_1k.webp",
+        "bytes": 413960,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/leafy_grass/leafy_grass_diff_2k.webp",
+        "bytes": 1741168,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "leafy_grass/nao": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/leafy_grass/leafy_grass_nao_1k.jpg",
+        "bytes": 843282,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/leafy_grass/leafy_grass_nao_2k.jpg",
+        "bytes": 4307786,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "ScatteredLeaves008/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/ScatteredLeaves008/ScatteredLeaves008_diff_1k.webp",
+        "bytes": 374436,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/ScatteredLeaves008/ScatteredLeaves008_diff_2k.webp",
+        "bytes": 1312916,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "ScatteredLeaves008/nao": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/ScatteredLeaves008/ScatteredLeaves008_nao_1k.jpg",
+        "bytes": 490858,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/ScatteredLeaves008/ScatteredLeaves008_nao_2k.jpg",
+        "bytes": 2717920,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "Bark005/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/Bark005/Bark005_diff_1k.webp",
+        "bytes": 27898,
+        "width": 1024,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/Bark005/Bark005_diff_2k.webp",
+        "bytes": 163282,
+        "width": 2048,
+        "height": 1024
+      }
+    },
+    "Bark005/nao": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/Bark005/Bark005_nao_1k.jpg",
+        "bytes": 124970,
+        "width": 1024,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/Bark005/Bark005_nao_2k.jpg",
+        "bytes": 631635,
+        "width": 2048,
+        "height": 1024
+      }
+    },
+    "LeafSet007/color": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/LeafSet007/LeafSet007_color_1k.jpg",
+        "bytes": 177056,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/LeafSet007/LeafSet007_color_2k.jpg",
+        "bytes": 514845,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "LeafSet007/opacity": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "textures/LeafSet007/LeafSet007_opacity_1k.png",
+        "bytes": 44480,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/LeafSet007/LeafSet007_opacity_2k.png",
+        "bytes": 102974,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "fern_02/alpha": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "models/fern_02/textures/fern_02_alpha_512.png",
+        "bytes": 53431,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "models/fern_02/textures/fern_02_alpha_1k.png",
+        "bytes": 85592,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "grass_medium_01/alpha": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "small": {
+        "url": "models/grass_medium_01/textures/grass_medium_01_alpha_512.png",
+        "bytes": 118373,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "models/grass_medium_01/textures/grass_medium_01_alpha_1k.png",
+        "bytes": 293763,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "the_sky_is_on_fire/dome": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "render",
+      "small": {
+        "url": "sky/the_sky_is_on_fire_dome_4k.webp",
+        "bytes": 163484,
+        "width": 4096,
+        "height": 1092
+      },
+      "large": {
+        "url": "sky/the_sky_is_on_fire_dome_8k.webp",
+        "bytes": 488394,
+        "width": 8192,
+        "height": 2184
+      }
+    },
+    "rocky_terrain_02/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/rocky_terrain_02/rocky_terrain_02_diff_1k.webp",
+        "bytes": 201970,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/rocky_terrain_02/rocky_terrain_02_diff_2k.webp",
+        "bytes": 831590,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "rocky_terrain_02/nao": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/rocky_terrain_02/rocky_terrain_02_nao_1k.jpg",
+        "bytes": 319863,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/rocky_terrain_02/rocky_terrain_02_nao_2k.jpg",
+        "bytes": 1945994,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "forrest_ground_01/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/forrest_ground_01/forrest_ground_01_diff_1k.webp",
+        "bytes": 360910,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/forrest_ground_01/forrest_ground_01_diff_2k.webp",
+        "bytes": 1470734,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "forrest_ground_01/nao": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/forrest_ground_01/forrest_ground_01_nao_1k.jpg",
+        "bytes": 853781,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/forrest_ground_01/forrest_ground_01_nao_2k.jpg",
+        "bytes": 4166916,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "forrest_ground_03/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/forrest_ground_03/forrest_ground_03_diff_1k.webp",
+        "bytes": 441060,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/forrest_ground_03/forrest_ground_03_diff_2k.webp",
+        "bytes": 2047634,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "aerial_rocks_02/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/aerial_rocks_02/aerial_rocks_02_diff_1k.webp",
+        "bytes": 343570,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/aerial_rocks_02/aerial_rocks_02_diff_2k.webp",
+        "bytes": 1390024,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "aerial_rocks_02/nao": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/aerial_rocks_02/aerial_rocks_02_nao_1k.jpg",
+        "bytes": 633293,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/aerial_rocks_02/aerial_rocks_02_nao_2k.jpg",
+        "bytes": 2896061,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "asphalt_02/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/asphalt_02/asphalt_02_diff_1k.webp",
+        "bytes": 414144,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/asphalt_02/asphalt_02_diff_2k.webp",
+        "bytes": 1771678,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "asphalt_02/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "textures/asphalt_02/asphalt_02_nr_1k.jpg",
+        "bytes": 635829,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/asphalt_02/asphalt_02_nr_2k.jpg",
+        "bytes": 3445122,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/fir_sapling_medium-branches/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_sapling_medium-branches_c_512.webp",
+        "bytes": 48824,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_sapling_medium-branches_c_1024.webp",
+        "bytes": 215642,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_sapling_medium-branches/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_sapling_medium-branches_nr_512.jpg",
+        "bytes": 131307,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_sapling_medium-branches_nr_1024.jpg",
+        "bytes": 448098,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_sapling_medium-twigs/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_sapling_medium-twigs_c_1024.webp",
+        "bytes": 216058,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "flora/tex/fir_sapling_medium-twigs_c_2048.webp",
+        "bytes": 509850,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/imp/fir-young-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-young-a_c_512.webp",
+        "bytes": 86512,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-young-a_c_1024.webp",
+        "bytes": 274354,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-young-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-young-a_n_512.webp",
+        "bytes": 124042,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-young-a_n_1024.webp",
+        "bytes": 367942,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-young-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-young-b_c_512.webp",
+        "bytes": 73926,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-young-b_c_1024.webp",
+        "bytes": 233388,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-young-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-young-b_n_512.webp",
+        "bytes": 108162,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-young-b_n_1024.webp",
+        "bytes": 311728,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-young-c/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-young-c_c_512.webp",
+        "bytes": 84050,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-young-c_c_1024.webp",
+        "bytes": 269832,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-young-c/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-young-c_n_512.webp",
+        "bytes": 124888,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-young-c_n_1024.webp",
+        "bytes": 371786,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-bark/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-bark_c_512.webp",
+        "bytes": 48824,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-bark_c_1024.webp",
+        "bytes": 215642,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-bark/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-bark_nr_512.jpg",
+        "bytes": 131307,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-bark_nr_1024.jpg",
+        "bytes": 448098,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-trunk_a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-trunk_a_c_512.webp",
+        "bytes": 47934,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-trunk_a_c_1024.webp",
+        "bytes": 185014,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-trunk_a/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-trunk_a_nr_512.jpg",
+        "bytes": 107311,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-trunk_a_nr_1024.jpg",
+        "bytes": 441027,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-twig/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-twig_c_1024.webp",
+        "bytes": 179232,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-twig_c_2048.webp",
+        "bytes": 399794,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/imp/fir-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-a_c_512.webp",
+        "bytes": 87984,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-a_c_1024.webp",
+        "bytes": 277558,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-a_n_512.webp",
+        "bytes": 146564,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-a_n_1024.webp",
+        "bytes": 469252,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-trunk_b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-trunk_b_c_512.webp",
+        "bytes": 42068,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-trunk_b_c_1024.webp",
+        "bytes": 147940,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fir_tree_01-trunk_b/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fir_tree_01-trunk_b_nr_512.jpg",
+        "bytes": 105107,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fir_tree_01-trunk_b_nr_1024.jpg",
+        "bytes": 407054,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-b_c_512.webp",
+        "bytes": 74210,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-b_c_1024.webp",
+        "bytes": 226548,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-b_n_512.webp",
+        "bytes": 123526,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-b_n_1024.webp",
+        "bytes": 370106,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-c/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-c_c_512.webp",
+        "bytes": 64956,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-c_c_1024.webp",
+        "bytes": 191016,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/fir-c/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/fir-c_n_512.webp",
+        "bytes": 87062,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/fir-c_n_1024.webp",
+        "bytes": 262068,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-05-image_1/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-05-image_1_c_512.webp",
+        "bytes": 101574,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-05-image_1_c_1024.webp",
+        "bytes": 305168,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-05-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-05-image_0_c_512.webp",
+        "bytes": 47856,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-05-image_0_c_1024.webp",
+        "bytes": 117300,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-a_c_512.webp",
+        "bytes": 84986,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-a_c_1024.webp",
+        "bytes": 283422,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-a_n_512.webp",
+        "bytes": 124614,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-a_n_1024.webp",
+        "bytes": 395888,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-06-image_1/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-06-image_1_c_512.webp",
+        "bytes": 101574,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-06-image_1_c_1024.webp",
+        "bytes": 305168,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-06-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-06-image_0_c_512.webp",
+        "bytes": 47856,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-06-image_0_c_1024.webp",
+        "bytes": 117300,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-b_c_512.webp",
+        "bytes": 80444,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-b_c_1024.webp",
+        "bytes": 268600,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-b_n_512.webp",
+        "bytes": 116708,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-b_n_1024.webp",
+        "bytes": 371628,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-01-image_1/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-01-image_1_c_512.webp",
+        "bytes": 101574,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-01-image_1_c_1024.webp",
+        "bytes": 305168,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-01-flat_thegroveapicaltwigs/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-01-flat_thegroveapicaltwigs_c_4.webp",
+        "bytes": 46,
+        "width": 4,
+        "height": 4
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-01-flat_thegroveapicaltwigs_c_8.webp",
+        "bytes": 46,
+        "width": 8,
+        "height": 8
+      }
+    },
+    "flora/tex/gt-birch-01-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-01-image_0_c_512.webp",
+        "bytes": 47856,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-01-image_0_c_1024.webp",
+        "bytes": 117300,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-young-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-young-a_c_512.webp",
+        "bytes": 93432,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-young-a_c_1024.webp",
+        "bytes": 289848,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-young-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-young-a_n_512.webp",
+        "bytes": 135410,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-young-a_n_1024.webp",
+        "bytes": 395102,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-02-image_1/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-02-image_1_c_512.webp",
+        "bytes": 101574,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-02-image_1_c_1024.webp",
+        "bytes": 305168,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/gt-birch-02-flat_thegroveapicaltwigs/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-02-flat_thegroveapicaltwigs_c_4.webp",
+        "bytes": 46,
+        "width": 4,
+        "height": 4
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-02-flat_thegroveapicaltwigs_c_8.webp",
+        "bytes": 46,
+        "width": 8,
+        "height": 8
+      }
+    },
+    "flora/tex/gt-birch-02-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/gt-birch-02-image_0_c_512.webp",
+        "bytes": 47856,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/gt-birch-02-image_0_c_1024.webp",
+        "bytes": 117300,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-young-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-young-b_c_512.webp",
+        "bytes": 85556,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-young-b_c_1024.webp",
+        "bytes": 259462,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/birch-young-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/birch-young-b_n_512.webp",
+        "bytes": 117970,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/birch-young-b_n_1024.webp",
+        "bytes": 337474,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/europan-tree-a-image_4/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/europan-tree-a-image_4_c_512.webp",
+        "bytes": 34324,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/europan-tree-a-image_4_c_1024.webp",
+        "bytes": 90326,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/europan-tree-a-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/europan-tree-a-image_0_c_512.webp",
+        "bytes": 64958,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/europan-tree-a-image_0_c_1024.webp",
+        "bytes": 262392,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/europan-tree-a-image_0/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/europan-tree-a-image_0_nr_512.jpg",
+        "bytes": 186615,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/europan-tree-a-image_0_nr_1024.jpg",
+        "bytes": 797329,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/oak-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/oak-a_c_512.webp",
+        "bytes": 74792,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/oak-a_c_1024.webp",
+        "bytes": 240660,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/oak-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/oak-a_n_512.webp",
+        "bytes": 108180,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/oak-a_n_1024.webp",
+        "bytes": 333814,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/europan-tree-b-image_4/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/europan-tree-b-image_4_c_512.webp",
+        "bytes": 34324,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/europan-tree-b-image_4_c_1024.webp",
+        "bytes": 90326,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/europan-tree-b-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/europan-tree-b-image_0_c_512.webp",
+        "bytes": 64958,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/europan-tree-b-image_0_c_1024.webp",
+        "bytes": 262392,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/europan-tree-b-image_0/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/europan-tree-b-image_0_nr_512.jpg",
+        "bytes": 186615,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/europan-tree-b-image_0_nr_1024.jpg",
+        "bytes": 797329,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/oak-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/oak-b_c_512.webp",
+        "bytes": 80060,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/oak-b_c_1024.webp",
+        "bytes": 269900,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/oak-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/oak-b_n_512.webp",
+        "bytes": 124472,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/imp/oak-b_n_1024.webp",
+        "bytes": 384736,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/searsia_lucida-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/searsia_lucida-main_c_512.webp",
+        "bytes": 59802,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/searsia_lucida-main_c_1024.webp",
+        "bytes": 160350,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/searsia_lucida-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/searsia_lucida-main_nr_512.jpg",
+        "bytes": 70966,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/searsia_lucida-main_nr_1024.jpg",
+        "bytes": 258907,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/bush-leafy-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-a_c_256.webp",
+        "bytes": 17244,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-a_c_512.webp",
+        "bytes": 49806,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-a_n_256.webp",
+        "bytes": 25178,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-a_n_512.webp",
+        "bytes": 78104,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-b_c_256.webp",
+        "bytes": 20770,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-b_c_512.webp",
+        "bytes": 55970,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-b_n_256.webp",
+        "bytes": 28558,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-b_n_512.webp",
+        "bytes": 81656,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-c/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-c_c_256.webp",
+        "bytes": 27372,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-c_c_512.webp",
+        "bytes": 72084,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-c/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-c_n_256.webp",
+        "bytes": 38528,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-c_n_512.webp",
+        "bytes": 104952,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-d/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-d_c_256.webp",
+        "bytes": 23888,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-d_c_512.webp",
+        "bytes": 69378,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-leafy-d/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-leafy-d_n_256.webp",
+        "bytes": 34504,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-leafy-d_n_512.webp",
+        "bytes": 108286,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/tex/searsia_burchellii-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/searsia_burchellii-main_c_512.webp",
+        "bytes": 27124,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/searsia_burchellii-main_c_1024.webp",
+        "bytes": 96046,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/searsia_burchellii-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/searsia_burchellii-main_nr_512.jpg",
+        "bytes": 32989,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/searsia_burchellii-main_nr_1024.jpg",
+        "bytes": 155215,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/bush-large-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-large-a_c_256.webp",
+        "bytes": 16704,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-large-a_c_512.webp",
+        "bytes": 53044,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/bush-large-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/bush-large-a_n_256.webp",
+        "bytes": 22322,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/bush-large-a_n_512.webp",
+        "bytes": 70738,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/tex/shrub_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_02-main_c_512.webp",
+        "bytes": 36868,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_02-main_c_1024.webp",
+        "bytes": 77800,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/brush-a/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/brush-a_c_256.webp",
+        "bytes": 11560,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/brush-a_c_512.webp",
+        "bytes": 31618,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/brush-a/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/brush-a_n_256.webp",
+        "bytes": 14060,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/brush-a_n_512.webp",
+        "bytes": 40252,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/brush-b/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/brush-b_c_256.webp",
+        "bytes": 12120,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/brush-b_c_512.webp",
+        "bytes": 32618,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/brush-b/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/brush-b_n_256.webp",
+        "bytes": 15802,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/brush-b_n_512.webp",
+        "bytes": 42716,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/tex/azalea-image_6/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_6_c_512.webp",
+        "bytes": 18250,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_6_c_1024.webp",
+        "bytes": 41990,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/azalea-image_3/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_3_c_512.webp",
+        "bytes": 15146,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_3_c_1024.webp",
+        "bytes": 38062,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/azalea-image_9/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_9_c_512.webp",
+        "bytes": 86720,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_9_c_1024.webp",
+        "bytes": 180888,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/azalea-image_9/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_9_nr_512.jpg",
+        "bytes": 92531,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_9_nr_1024.jpg",
+        "bytes": 229912,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/azalea-image_11/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_11_c_512.webp",
+        "bytes": 41680,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_11_c_1024.webp",
+        "bytes": 85194,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/azalea-image_11/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_11_nr_512.jpg",
+        "bytes": 52788,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_11_nr_1024.jpg",
+        "bytes": 129306,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/azalea-image_0/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/azalea-image_0_c_512.webp",
+        "bytes": 43926,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/azalea-image_0_c_1024.webp",
+        "bytes": 107804,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/imp/azalea-pink/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/azalea-pink_c_256.webp",
+        "bytes": 15458,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/azalea-pink_c_512.webp",
+        "bytes": 43970,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/imp/azalea-pink/n": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/imp/azalea-pink_n_256.webp",
+        "bytes": 28810,
+        "width": 256,
+        "height": 256
+      },
+      "large": {
+        "url": "flora/imp/azalea-pink_n_512.webp",
+        "bytes": 85418,
+        "width": 512,
+        "height": 512
+      }
+    },
+    "flora/tex/fern_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fern_02-main_c_512.webp",
+        "bytes": 47068,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fern_02-main_c_1024.webp",
+        "bytes": 81344,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fern_02-fern-a_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fern_02-fern-a_cards_color_c_512.webp",
+        "bytes": 27604,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fern_02-fern-a_cards_color_c_1024.webp",
+        "bytes": 73986,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fern_02-fern-b_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fern_02-fern-b_cards_color_c_512.webp",
+        "bytes": 36840,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fern_02-fern-b_cards_color_c_1024.webp",
+        "bytes": 97874,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fern_02-fern-c_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fern_02-fern-c_cards_color_c_512.webp",
+        "bytes": 43366,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fern_02-fern-c_cards_color_c_1024.webp",
+        "bytes": 115912,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/fern_02-fern-d_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/fern_02-fern-d_cards_color_c_512.webp",
+        "bytes": 38044,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/fern_02-fern-d_cards_color_c_1024.webp",
+        "bytes": 97694,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/grass_medium_01-grass-tuft-a_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/grass_medium_01-grass-tuft-a_cards_color_c_512.webp",
+        "bytes": 67548,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/grass_medium_01-grass-tuft-a_cards_color_c_1024.webp",
+        "bytes": 215000,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/grass_medium_01-grass-tuft-b_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/grass_medium_01-grass-tuft-b_cards_color_c_512.webp",
+        "bytes": 62164,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/grass_medium_01-grass-tuft-b_cards_color_c_1024.webp",
+        "bytes": 193532,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/grass_medium_02-grass-low_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/grass_medium_02-grass-low_cards_color_c_512.webp",
+        "bytes": 55622,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/grass_medium_02-grass-low_cards_color_c_1024.webp",
+        "bytes": 167684,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/celandine_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/celandine_01-main_c_512.webp",
+        "bytes": 93392,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/celandine_01-main_c_1024.webp",
+        "bytes": 203672,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/celandine_01-flower-yellow_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/celandine_01-flower-yellow_cards_color_c_512.webp",
+        "bytes": 45092,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/celandine_01-flower-yellow_cards_color_c_1024.webp",
+        "bytes": 104782,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/periwinkle_plant-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/periwinkle_plant-main_c_512.webp",
+        "bytes": 55956,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/periwinkle_plant-main_c_1024.webp",
+        "bytes": 114160,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/periwinkle_plant-flower-pink_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/periwinkle_plant-flower-pink_cards_color_c_512.webp",
+        "bytes": 38202,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/periwinkle_plant-flower-pink_cards_color_c_1024.webp",
+        "bytes": 99696,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dandelion_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dandelion_01-main_c_512.webp",
+        "bytes": 81406,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dandelion_01-main_c_1024.webp",
+        "bytes": 167028,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dandelion_01-dandelion_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dandelion_01-dandelion_cards_color_c_512.webp",
+        "bytes": 43790,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dandelion_01-dandelion_cards_color_c_1024.webp",
+        "bytes": 95566,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/flower_gazania-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/flower_gazania-main_c_512.webp",
+        "bytes": 77306,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/flower_gazania-main_c_1024.webp",
+        "bytes": 171832,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/flower_gazania-flower-orange_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/flower_gazania-flower-orange_cards_color_c_512.webp",
+        "bytes": 49386,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/flower_gazania-flower-orange_cards_color_c_1024.webp",
+        "bytes": 115530,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/shrub_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_01-main_c_512.webp",
+        "bytes": 44448,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_01-main_c_1024.webp",
+        "bytes": 104840,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/shrub_01-herb-white_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_01-herb-white_cards_color_c_512.webp",
+        "bytes": 34996,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_01-herb-white_cards_color_c_1024.webp",
+        "bytes": 76528,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/shrub_04-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_04-main_c_512.webp",
+        "bytes": 26410,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_04-main_c_1024.webp",
+        "bytes": 54998,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/shrub_04-sprigs_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_04-sprigs_cards_color_c_512.webp",
+        "bytes": 28406,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_04-sprigs_cards_color_c_1024.webp",
+        "bytes": 75972,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/shrub_sorrel_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_sorrel_01-main_c_512.webp",
+        "bytes": 36312,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_sorrel_01-main_c_1024.webp",
+        "bytes": 64448,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/shrub_sorrel_01-clover_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/shrub_sorrel_01-clover_cards_color_c_512.webp",
+        "bytes": 65268,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/shrub_sorrel_01-clover_cards_color_c_1024.webp",
+        "bytes": 138054,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/nettle_plant-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/nettle_plant-main_c_512.webp",
+        "bytes": 83388,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/nettle_plant-main_c_1024.webp",
+        "bytes": 164950,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/nettle_plant-nettle_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/nettle_plant-nettle_cards_color_c_512.webp",
+        "bytes": 28130,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/nettle_plant-nettle_cards_color_c_1024.webp",
+        "bytes": 72558,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/weed_plant_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/weed_plant_02-main_c_512.webp",
+        "bytes": 64646,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/weed_plant_02-main_c_1024.webp",
+        "bytes": 153352,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/weed_plant_02-weeds_cards_color/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/weed_plant_02-weeds_cards_color_c_512.webp",
+        "bytes": 33172,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/weed_plant_02-weeds_cards_color_c_1024.webp",
+        "bytes": 71114,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/ivy-hanging-image_3/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/ivy-hanging-image_3_c_512.webp",
+        "bytes": 44522,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/ivy-hanging-image_3_c_1024.webp",
+        "bytes": 130970,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/rock_moss_set_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_moss_set_01-main_c_512.webp",
+        "bytes": 31378,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_moss_set_01-main_c_1024.webp",
+        "bytes": 106436,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/rock_moss_set_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_moss_set_01-main_nr_512.jpg",
+        "bytes": 54231,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_moss_set_01-main_nr_1024.jpg",
+        "bytes": 237697,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/rock_moss_set_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_moss_set_02-main_c_512.webp",
+        "bytes": 35674,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_moss_set_02-main_c_1024.webp",
+        "bytes": 120496,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/rock_moss_set_02-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_moss_set_02-main_nr_512.jpg",
+        "bytes": 89193,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_moss_set_02-main_nr_1024.jpg",
+        "bytes": 348209,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/boulder_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/boulder_01-main_c_512.webp",
+        "bytes": 77046,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/boulder_01-main_c_1024.webp",
+        "bytes": 267774,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/boulder_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/boulder_01-main_nr_512.jpg",
+        "bytes": 120627,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/boulder_01-main_nr_1024.jpg",
+        "bytes": 438250,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/namaqualand_boulder_03-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_boulder_03-main_c_512.webp",
+        "bytes": 64340,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_boulder_03-main_c_1024.webp",
+        "bytes": 248346,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/namaqualand_boulder_03-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_boulder_03-main_nr_512.jpg",
+        "bytes": 72927,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_boulder_03-main_nr_1024.jpg",
+        "bytes": 257421,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/namaqualand_boulder_04-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_boulder_04-main_c_512.webp",
+        "bytes": 69436,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_boulder_04-main_c_1024.webp",
+        "bytes": 259520,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/namaqualand_boulder_04-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_boulder_04-main_nr_512.jpg",
+        "bytes": 83496,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_boulder_04-main_nr_1024.jpg",
+        "bytes": 307037,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/rock_face_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_face_01-main_c_512.webp",
+        "bytes": 57142,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_face_01-main_c_2048.webp",
+        "bytes": 671670,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/rock_face_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_face_01-main_nr_512.jpg",
+        "bytes": 99785,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_face_01-main_nr_2048.jpg",
+        "bytes": 1398051,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/rock_face_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_face_02-main_c_512.webp",
+        "bytes": 69800,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_face_02-main_c_2048.webp",
+        "bytes": 796852,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/rock_face_02-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/rock_face_02-main_nr_512.jpg",
+        "bytes": 107296,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/rock_face_02-main_nr_2048.jpg",
+        "bytes": 1391388,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/mountainside-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/mountainside-main_c_512.webp",
+        "bytes": 65996,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/mountainside-main_c_2048.webp",
+        "bytes": 761254,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/mountainside-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/mountainside-main_nr_512.jpg",
+        "bytes": 141691,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/mountainside-main_nr_2048.jpg",
+        "bytes": 1802149,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/namaqualand_cliff_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_cliff_02-main_c_512.webp",
+        "bytes": 59292,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_cliff_02-main_c_2048.webp",
+        "bytes": 541360,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/namaqualand_cliff_02-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_cliff_02-main_nr_512.jpg",
+        "bytes": 93045,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_cliff_02-main_nr_2048.jpg",
+        "bytes": 1326791,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/namaqualand_cliff_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_cliff_01-main_c_512.webp",
+        "bytes": 34830,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_cliff_01-main_c_2048.webp",
+        "bytes": 378392,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/namaqualand_cliff_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/namaqualand_cliff_01-main_nr_512.jpg",
+        "bytes": 69689,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/namaqualand_cliff_01-main_nr_2048.jpg",
+        "bytes": 1112591,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/coastal_cliff_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/coastal_cliff_02-main_c_512.webp",
+        "bytes": 59212,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/coastal_cliff_02-main_c_2048.webp",
+        "bytes": 543320,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/coastal_cliff_02-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/coastal_cliff_02-main_nr_512.jpg",
+        "bytes": 49198,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/coastal_cliff_02-main_nr_2048.jpg",
+        "bytes": 1300040,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "flora/tex/dead_tree_trunk_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dead_tree_trunk_02-main_c_512.webp",
+        "bytes": 69458,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dead_tree_trunk_02-main_c_1024.webp",
+        "bytes": 251398,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dead_tree_trunk_02-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dead_tree_trunk_02-main_nr_512.jpg",
+        "bytes": 100520,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dead_tree_trunk_02-main_nr_1024.jpg",
+        "bytes": 424891,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dead_tree_trunk-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dead_tree_trunk-main_c_512.webp",
+        "bytes": 41142,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dead_tree_trunk-main_c_1024.webp",
+        "bytes": 143250,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dead_tree_trunk-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dead_tree_trunk-main_nr_512.jpg",
+        "bytes": 107190,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dead_tree_trunk-main_nr_1024.jpg",
+        "bytes": 378563,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/tree_stump_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/tree_stump_01-main_c_512.webp",
+        "bytes": 69272,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/tree_stump_01-main_c_1024.webp",
+        "bytes": 257266,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/tree_stump_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/tree_stump_01-main_nr_512.jpg",
+        "bytes": 156072,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/tree_stump_01-main_nr_1024.jpg",
+        "bytes": 520567,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/tree_stump_02-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/tree_stump_02-main_c_512.webp",
+        "bytes": 62164,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/tree_stump_02-main_c_1024.webp",
+        "bytes": 255266,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/tree_stump_02-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/tree_stump_02-main_nr_512.jpg",
+        "bytes": 148461,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/tree_stump_02-main_nr_1024.jpg",
+        "bytes": 589676,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/root_cluster_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/root_cluster_01-main_c_512.webp",
+        "bytes": 44716,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/root_cluster_01-main_c_1024.webp",
+        "bytes": 168904,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/root_cluster_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/root_cluster_01-main_nr_512.jpg",
+        "bytes": 132771,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/root_cluster_01-main_nr_1024.jpg",
+        "bytes": 583360,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dry_branches_medium_01-main/c": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dry_branches_medium_01-main_c_512.webp",
+        "bytes": 52870,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dry_branches_medium_01-main_c_1024.webp",
+        "bytes": 177768,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "flora/tex/dry_branches_medium_01-main/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/tex/dry_branches_medium_01-main_nr_512.jpg",
+        "bytes": 122177,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "flora/tex/dry_branches_medium_01-main_nr_1024.jpg",
+        "bytes": 445173,
+        "width": 1024,
+        "height": 1024
+      }
+    }
+  },
+  "hdr": {
+    "autumn_forest_04": {
+      "firstLoad": true,
+      "small": {
+        "url": "hdri/autumn_forest_04_1k.hdr",
+        "bytes": 1959488
+      },
+      "large": {
+        "url": "hdri/autumn_forest_04_2k.hdr",
+        "bytes": 7737715
+      }
+    },
+    "the_sky_is_on_fire": {
+      "firstLoad": true,
+      "owner": "render",
+      "small": {
+        "url": "hdri/the_sky_is_on_fire_1k.hdr",
+        "bytes": 1191068
+      }
+    }
+  },
+  "gltf": {
+    "fern_02": {
+      "firstLoad": true,
+      "triangles": 4400,
+      "small": {
+        "url": "models/fern_02/fern_02_512.gltf",
+        "bytes": 252659
+      },
+      "large": {
+        "url": "models/fern_02/fern_02_1k.gltf",
+        "bytes": 967504,
+        "images": {
+          "fern_02_nor_gl": "models/fern_02/textures/fern_02_nor_gl_1k.jpg",
+          "fern_02_diff-fern_02_alpha": "models/fern_02/textures/fern_02_diff_1k.jpg",
+          "fern_02_rough": "models/fern_02/textures/fern_02_arm_1k.jpg"
+        }
+      }
+    },
+    "grass_medium_01": {
+      "firstLoad": true,
+      "triangles": 8126,
+      "small": {
+        "url": "models/grass_medium_01/grass_medium_01_512.gltf",
+        "bytes": 728101
+      },
+      "large": {
+        "url": "models/grass_medium_01/grass_medium_01_1k.gltf",
+        "bytes": 2047149,
+        "images": {
+          "grass_medium_01_nor_gl": "models/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+          "grass_medium_01_diff-grass_medium_01_alpha": "models/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+          "grass_medium_01_rough": "models/grass_medium_01/textures/grass_medium_01_arm_1k.jpg"
+        }
+      }
+    },
+    "dead_tree_trunk_02": {
+      "firstLoad": true,
+      "triangles": 6999,
+      "small": {
+        "url": "models/dead_tree_trunk_02/dead_tree_trunk_02_512.gltf",
+        "bytes": 571144
+      },
+      "large": {
+        "url": "models/dead_tree_trunk_02/dead_tree_trunk_02_1k.gltf",
+        "bytes": 2931472,
+        "images": {
+          "dead_tree_trunk_02_nor_gl": "models/dead_tree_trunk_02/textures/dead_tree_trunk_02_nor_gl_1k.jpg",
+          "dead_tree_trunk_02_diff": "models/dead_tree_trunk_02/textures/dead_tree_trunk_02_diff_1k.jpg",
+          "dead_tree_trunk_02_rough": "models/dead_tree_trunk_02/textures/dead_tree_trunk_02_arm_1k.jpg"
+        }
+      }
+    },
+    "tree_stump_01": {
+      "firstLoad": true,
+      "triangles": 5000,
+      "small": {
+        "url": "models/tree_stump_01/tree_stump_01_512.gltf",
+        "bytes": 562740
+      },
+      "large": {
+        "url": "models/tree_stump_01/tree_stump_01_1k.gltf",
+        "bytes": 2973193,
+        "images": {
+          "tree_stump_01_nor_gl": "models/tree_stump_01/textures/tree_stump_01_nor_gl_1k.jpg",
+          "tree_stump_01_diff": "models/tree_stump_01/textures/tree_stump_01_diff_1k.jpg",
+          "tree_stump_01_rough": "models/tree_stump_01/textures/tree_stump_01_arm_1k.jpg"
+        }
+      }
+    },
+    "dry_branches_medium_01": {
+      "firstLoad": true,
+      "triangles": 4499,
+      "small": {
+        "url": "models/dry_branches_medium_01/dry_branches_medium_01_512.gltf",
+        "bytes": 548378
+      },
+      "large": {
+        "url": "models/dry_branches_medium_01/dry_branches_medium_01_1k.gltf",
+        "bytes": 2784333,
+        "images": {
+          "dry_branches_medium_01_nor_gl": "models/dry_branches_medium_01/textures/dry_branches_medium_01_nor_gl_1k.jpg",
+          "dry_branches_medium_01_diff": "models/dry_branches_medium_01/textures/dry_branches_medium_01_diff_1k.jpg",
+          "dry_branches_medium_01_rough": "models/dry_branches_medium_01/textures/dry_branches_medium_01_arm_1k.jpg"
+        }
+      }
+    },
+    "strada-car": {
+      "firstLoad": true,
+      "owner": "car",
+      "small": {
+        "url": "car/strada-car.glb",
+        "bytes": 3702880
+      }
+    },
+    "flora/mesh/fir-young-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fir-young-a.glb",
+        "bytes": 313676
+      }
+    },
+    "flora/mesh/fir-young-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fir-young-b.glb",
+        "bytes": 241828
+      }
+    },
+    "flora/mesh/fir-young-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fir-young-c.glb",
+        "bytes": 216896
+      }
+    },
+    "flora/mesh/fir-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fir-a.glb",
+        "bytes": 530068
+      }
+    },
+    "flora/mesh/fir-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fir-b.glb",
+        "bytes": 432272
+      }
+    },
+    "flora/mesh/fir-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fir-c.glb",
+        "bytes": 318576
+      }
+    },
+    "flora/mesh/birch-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/birch-a.glb",
+        "bytes": 257812
+      }
+    },
+    "flora/mesh/birch-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/birch-b.glb",
+        "bytes": 246360
+      }
+    },
+    "flora/mesh/birch-young-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/birch-young-a.glb",
+        "bytes": 102240
+      }
+    },
+    "flora/mesh/birch-young-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/birch-young-b.glb",
+        "bytes": 92824
+      }
+    },
+    "flora/mesh/oak-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/oak-a.glb",
+        "bytes": 560532
+      }
+    },
+    "flora/mesh/oak-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/oak-b.glb",
+        "bytes": 477960
+      }
+    },
+    "flora/mesh/bush-leafy-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/bush-leafy-a.glb",
+        "bytes": 141008
+      }
+    },
+    "flora/mesh/bush-leafy-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/bush-leafy-b.glb",
+        "bytes": 83328
+      }
+    },
+    "flora/mesh/bush-leafy-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/bush-leafy-c.glb",
+        "bytes": 78040
+      }
+    },
+    "flora/mesh/bush-leafy-d": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/bush-leafy-d.glb",
+        "bytes": 165064
+      }
+    },
+    "flora/mesh/bush-large-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/bush-large-a.glb",
+        "bytes": 192528
+      }
+    },
+    "flora/mesh/brush-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/brush-a.glb",
+        "bytes": 52228
+      }
+    },
+    "flora/mesh/brush-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/brush-b.glb",
+        "bytes": 58608
+      }
+    },
+    "flora/mesh/azalea-pink": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/azalea-pink.glb",
+        "bytes": 122808
+      }
+    },
+    "flora/mesh/fern-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fern-a.glb",
+        "bytes": 12908
+      }
+    },
+    "flora/mesh/fern-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fern-b.glb",
+        "bytes": 14708
+      }
+    },
+    "flora/mesh/fern-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fern-c.glb",
+        "bytes": 14564
+      }
+    },
+    "flora/mesh/fern-d": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/fern-d.glb",
+        "bytes": 12892
+      }
+    },
+    "flora/mesh/grass-tuft-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/grass-tuft-a.glb",
+        "bytes": 5104
+      }
+    },
+    "flora/mesh/grass-tuft-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/grass-tuft-b.glb",
+        "bytes": 5112
+      }
+    },
+    "flora/mesh/grass-low": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/grass-low.glb",
+        "bytes": 5116
+      }
+    },
+    "flora/mesh/flower-yellow": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/flower-yellow.glb",
+        "bytes": 14008
+      }
+    },
+    "flora/mesh/flower-pink": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/flower-pink.glb",
+        "bytes": 14672
+      }
+    },
+    "flora/mesh/dandelion": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/dandelion.glb",
+        "bytes": 13280
+      }
+    },
+    "flora/mesh/flower-orange": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/flower-orange.glb",
+        "bytes": 14716
+      }
+    },
+    "flora/mesh/herb-white": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/herb-white.glb",
+        "bytes": 15772
+      }
+    },
+    "flora/mesh/sprigs": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/sprigs.glb",
+        "bytes": 12824
+      }
+    },
+    "flora/mesh/clover": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/clover.glb",
+        "bytes": 13700
+      }
+    },
+    "flora/mesh/nettle": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/nettle.glb",
+        "bytes": 14708
+      }
+    },
+    "flora/mesh/weeds": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/weeds.glb",
+        "bytes": 12904
+      }
+    },
+    "flora/mesh/ivy-hanging": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/ivy-hanging.glb",
+        "bytes": 42804
+      }
+    },
+    "flora/mesh/rock-mossy-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-mossy-a.glb",
+        "bytes": 43000
+      }
+    },
+    "flora/mesh/rock-mossy-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-mossy-b.glb",
+        "bytes": 44264
+      }
+    },
+    "flora/mesh/rock-mossy-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-mossy-c.glb",
+        "bytes": 39656
+      }
+    },
+    "flora/mesh/rock-mossy-d": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-mossy-d.glb",
+        "bytes": 38336
+      }
+    },
+    "flora/mesh/rock-mossy-e": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-mossy-e.glb",
+        "bytes": 36592
+      }
+    },
+    "flora/mesh/rock-small-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-small-a.glb",
+        "bytes": 22824
+      }
+    },
+    "flora/mesh/rock-small-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-small-b.glb",
+        "bytes": 25676
+      }
+    },
+    "flora/mesh/rock-small-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/rock-small-c.glb",
+        "bytes": 25468
+      }
+    },
+    "flora/mesh/boulder-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/boulder-a.glb",
+        "bytes": 61992
+      }
+    },
+    "flora/mesh/boulder-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/boulder-b.glb",
+        "bytes": 43336
+      }
+    },
+    "flora/mesh/boulder-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/boulder-c.glb",
+        "bytes": 43496
+      }
+    },
+    "flora/mesh/cliff-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/cliff-a.glb",
+        "bytes": 121244
+      }
+    },
+    "flora/mesh/cliff-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/cliff-b.glb",
+        "bytes": 127680
+      }
+    },
+    "flora/mesh/cliff-c": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/cliff-c.glb",
+        "bytes": 157608
+      }
+    },
+    "flora/mesh/cliff-d": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/cliff-d.glb",
+        "bytes": 193012
+      }
+    },
+    "flora/mesh/cliff-e": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/cliff-e.glb",
+        "bytes": 116712
+      }
+    },
+    "flora/mesh/cliff-long": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/cliff-long.glb",
+        "bytes": 303044
+      }
+    },
+    "flora/mesh/log-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/log-a.glb",
+        "bytes": 59048
+      }
+    },
+    "flora/mesh/log-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/log-b.glb",
+        "bytes": 34892
+      }
+    },
+    "flora/mesh/stump-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/stump-a.glb",
+        "bytes": 48644
+      }
+    },
+    "flora/mesh/stump-b": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/stump-b.glb",
+        "bytes": 46500
+      }
+    },
+    "flora/mesh/roots-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/roots-a.glb",
+        "bytes": 64164
+      }
+    },
+    "flora/mesh/branch-a": {
+      "firstLoad": false,
+      "owner": "flora",
+      "small": {
+        "url": "flora/mesh/branch-a.glb",
+        "bytes": 23840
+      }
+    }
+  },
+  "firstLoadBytes": 21187918,
+  "streamedBytes": 101741458,
+  "flora": {
+    "firstLoadBytes": 13435944,
+    "meshBytes": 6645476,
+    "firstLoadTextureBytes": 6790468,
+    "streamedBytes": 42326520,
+    "species": 60
+  }
+}

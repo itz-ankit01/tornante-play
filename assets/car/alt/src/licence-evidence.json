@@ -1,0 +1,63 @@
+{
+  "source": {
+    "uid": "e426a6e57b364b3fa6c29775c72cac05",
+    "title": "Selva Hypercar concept by Max Hordin 2019",
+    "author": "Max Hordin",
+    "authorUrl": "https://sketchfab.com/maxhordin",
+    "page": "https://sketchfab.com/3d-models/selva-hypercar-concept-by-max-hordin-2019-e426a6e57b364b3fa6c29775c72cac05",
+    "licence": "CC-BY-4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "glbUrl": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-147/e426a6e57b364b3fa6c29775c72cac05.glb",
+    "glbFile": "selva-hypercar-concept.glb",
+    "sha256": "3ed8af35f62ede6ab99987f50b69bef867d62c732021592df813d6dba465ef2e",
+    "bytes": 37689904,
+    "metaApi": "https://api.sketchfab.com/v3/models/e426a6e57b364b3fa6c29775c72cac05"
+  },
+  "glbAsset": {
+    "extras": {
+      "author": "Max Hordin (https://sketchfab.com/maxhordin)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/selva-hypercar-concept-by-max-hordin-2019-e426a6e57b364b3fa6c29775c72cac05",
+      "title": "Selva Hypercar concept by Max Hordin 2019"
+    },
+    "generator": "Sketchfab-12.66.0",
+    "version": "2.0"
+  },
+  "sketchfabApi": {
+    "fetchedAt": "2026-12-21T18:04:48.006Z",
+    "uid": "e426a6e57b364b3fa6c29775c72cac05",
+    "name": "Selva Hypercar concept by Max Hordin 2019",
+    "viewerUrl": "https://sketchfab.com/3d-models/selva-hypercar-concept-by-max-hordin-2019-e426a6e57b364b3fa6c29775c72cac05",
+    "user": {
+      "username": "maxhordin",
+      "displayName": "Max Hordin",
+      "profileUrl": "https://sketchfab.com/maxhordin"
+    },
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "isDownloadable": true,
+    "publishedAt": "2021-03-05T17:15:13.195382",
+    "faceCount": 1258637,
+    "vertexCount": 647439,
+    "description": "Even after 2 years, this design seems very successful to me. And despite the fact that when I made the 3d model, my level of modeling was low (also it was decimeted for sketchfab)\n\nCheck out renders and my other works on Behance or Artstation : linktr.ee/max_hordin",
+    "tags": [
+      "sportcar",
+      "automotive",
+      "supercar",
+      "designer",
+      "hypercar",
+      "cardesign",
+      "conceptcar",
+      "vehicle",
+      "design",
+      "car",
+      "free"
+    ]
+  }
+}

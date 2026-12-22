@@ -1,0 +1,125 @@
+{
+  "id": "crinale-gt",
+  "name": "Crinale GT",
+  "asset": "assets/car/coupe/strada-coupe.glb",
+  "frame": "+X forward, +Y up, +Z right, metres; origin on the ground at mid-wheelbase on the centreline",
+  "lengthM": 4.789,
+  "widthM": 1.894,
+  "widthWithMirrorsM": 2.03,
+  "heightM": 1.391,
+  "wheelbaseM": 2.86,
+  "trackFrontM": 1.62,
+  "trackRearM": 1.61,
+  "frontOverhangM": 0.85,
+  "rearOverhangM": 1.079,
+  "groundClearanceM": 0.125,
+  "tyreRadiusM": 0.34,
+  "wheelCentres": {
+    "FL": [
+      1.43,
+      0.34,
+      -0.81
+    ],
+    "FR": [
+      1.43,
+      0.34,
+      0.81
+    ],
+    "RL": [
+      -1.43,
+      0.34,
+      -0.805
+    ],
+    "RR": [
+      -1.43,
+      0.34,
+      0.805
+    ]
+  },
+  "massKg": 1725,
+  "cgHeightM": 0.48,
+  "weightFront": 0.52,
+  "cgXM": 0.057,
+  "drivetrain": "RWD",
+  "powerKw": 375,
+  "torqueNm": 650,
+  "redlineRpm": 7200,
+  "idleRpm": 800,
+  "gearRatios": [
+    5.0,
+    3.2,
+    2.143,
+    1.72,
+    1.314,
+    1.0,
+    0.822,
+    0.64
+  ],
+  "reverseRatio": 3.478,
+  "finalDrive": 3.154,
+  "topSpeedKmh": 290,
+  "cockpitCamera": [
+    -0.42,
+    1.15,
+    -0.37
+  ],
+  "steeringWheel": {
+    "node": "steering_wheel",
+    "pivot": [
+      0.105,
+      0.885,
+      -0.37
+    ],
+    "axis": [
+      -0.9,
+      0.436,
+      0.0
+    ]
+  },
+  "nodes": {
+    "body": "body",
+    "glass": "canopy_glass",
+    "cockpit": "cockpit",
+    "camera": "cockpit_camera",
+    "wheels": [
+      "wheel_FL",
+      "wheel_FR",
+      "wheel_RL",
+      "wheel_RR"
+    ],
+    "brakes": [
+      "brake_FL",
+      "brake_FR",
+      "brake_RL",
+      "brake_RR"
+    ]
+  },
+  "materials": [
+    "alu",
+    "brake_disc",
+    "caliper",
+    "carbon",
+    "glass",
+    "grille",
+    "interior",
+    "lamp_chrome",
+    "lamp_dark",
+    "lamp_lens",
+    "leather",
+    "lens_smoke",
+    "light_front",
+    "light_rear",
+    "mirror",
+    "paint",
+    "plastic_black",
+    "reflector_red",
+    "screen",
+    "steel",
+    "trim_black",
+    "tyre",
+    "underbody",
+    "wheel_gold"
+  ],
+  "triangles": 263862,
+  "glbBytes": 4215896
+}
