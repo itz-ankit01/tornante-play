@@ -25,11 +25,11 @@ no third-party artwork.
 | dry_decay_leaves | Poly Haven | https://polyhaven.com/a/dry_decay_leaves | heaps of fallen leaves against kerbs, rails and walls | CC0 1.0 |
 | Foliage001 | ambientCG | https://ambientcg.com/view?id=Foliage001 | grass blades (composed into atlas/foliage_*.webp) | CC0 1.0 |
 | Foliage002 | ambientCG | https://ambientcg.com/view?id=Foliage002 | dry grass seed heads (composed into atlas/foliage_*.webp) | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://polyhaven.com/a/gravel_floor_02 | gravel shoulder strips | CC0 1.0 |
+| Gravel040 | ambientCG | https://ambientcg.com/a/Gravel040 | gravel shoulder strips and the verge strip (packed by scripts/dressing/pack_road.py) | CC0 1.0 |
 | large_sandstone_blocks_01 | Poly Haven | https://polyhaven.com/a/large_sandstone_blocks_01 | viaduct, tunnel portal | CC0 1.0 |
 | LeafSet011 | ambientCG | https://ambientcg.com/view?id=LeafSet011 | dry beech-like leaves (composed into atlas/foliage_*.webp) | CC0 1.0 |
 | LeafSet017 | ambientCG | https://ambientcg.com/view?id=LeafSet017 | ivy leaves (composed into atlas/foliage_*.webp) | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://polyhaven.com/a/marble_cliff_03 | rock faces: the large-scale fracture pattern of a cliff | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://polyhaven.com/a/marble_cliff_01 | rock faces: the large-scale fracture pattern of a cliff | CC0 1.0 |
 | rocky_trail | Poly Haven | https://polyhaven.com/a/rocky_trail | scree and soil at the foot and the brow of rock faces | CC0 1.0 |
 
 ## Source files (as downloaded)
@@ -85,14 +85,6 @@ md5 is of the downloaded file. Poly Haven files were verified against the md5 pu
 | dry_decay_leaves | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_decay_leaves/dry_decay_leaves_nor_gl_2k.jpg | `d738a242d0b12ba5da47d705622b585b` | 3920921 | CC0 1.0 |
 | Foliage001 | ambientCG | https://ambientcg.com/get?file=Foliage001_2K-JPG.zip | `7101a6c7df6565ba8babbd890eec57cf` | 12221503 | CC0 1.0 |
 | Foliage002 | ambientCG | https://ambientcg.com/get?file=Foliage002_2K-JPG.zip | `00e5909326e765872da397cf3cc73c91` | 9235597 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_arm_1k.jpg | `985dce4fb099a723dc083286d2ed757a` | 1103127 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_diff_1k.jpg | `9e420814367b8ee7a25bcfea10ff4b08` | 1240441 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_disp_1k.jpg | `1ba47d543943b4d855d169603f4c579e` | 682480 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_nor_gl_1k.jpg | `ed3da750848a3e05faff98bc5b08c491` | 1545680 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_02/gravel_floor_02_arm_2k.jpg | `864559719eba2c5784390aae97f88233` | 4204438 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_02/gravel_floor_02_diff_2k.jpg | `db7865191e53523b2b9eabc85a7f73c3` | 4698557 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_02/gravel_floor_02_disp_2k.jpg | `3b1b0ad87e97f3723c48d1229eb81870` | 2160182 | CC0 1.0 |
-| gravel_floor_02 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_02/gravel_floor_02_nor_gl_2k.jpg | `6d1c9823f61e798fe15388e99668be7a` | 5894173 | CC0 1.0 |
 | large_sandstone_blocks_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks_01/large_sandstone_blocks_01_arm_1k.jpg | `d48e940353414dc6a0c70dedc1141265` | 195142 | CC0 1.0 |
 | large_sandstone_blocks_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks_01/large_sandstone_blocks_01_diff_1k.jpg | `78dd6175efd141c63bf19cc40f97cb9a` | 611293 | CC0 1.0 |
 | large_sandstone_blocks_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks_01/large_sandstone_blocks_01_disp_1k.jpg | `a6e687b066c10cdacf534891e1760fd1` | 157380 | CC0 1.0 |
@@ -103,14 +95,14 @@ md5 is of the downloaded file. Poly Haven files were verified against the md5 pu
 | large_sandstone_blocks_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks_01/large_sandstone_blocks_01_nor_gl_2k.jpg | `82ff585bf87de456cd7588773a765a81` | 3819684 | CC0 1.0 |
 | LeafSet011 | ambientCG | https://ambientcg.com/get?file=LeafSet011_2K-JPG.zip | `d46eb94b883d01bc14ea25ab937d9109` | 14859220 | CC0 1.0 |
 | LeafSet017 | ambientCG | https://ambientcg.com/get?file=LeafSet017_2K-JPG.zip | `246bf7cb89b70b6e56cf24b2d4daa38b` | 11557785 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_arm_1k.jpg | `26ab82420e2e403d6bd738bfb65d3d59` | 651595 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_diff_1k.jpg | `b9ed9b691903facfabace192214cc764` | 894342 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_disp_1k.jpg | `4003b4ff0bb467b3bb105d592bff14f8` | 209107 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_nor_gl_1k.jpg | `1d253eb8a24972c81886de61ad95143e` | 939836 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_03/marble_cliff_03_arm_2k.jpg | `4d4d29385e4c9e28dacfa93aa0eed227` | 2129659 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_03/marble_cliff_03_diff_2k.jpg | `3cbe8619112065b98260c3507e77bf28` | 3068300 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_03/marble_cliff_03_disp_2k.jpg | `d4a6410d30b90db6f0a5f0b894131398` | 619361 | CC0 1.0 |
-| marble_cliff_03 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_03/marble_cliff_03_nor_gl_2k.jpg | `e991fc38fdc039cf646da0846c781162` | 2771168 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_arm_1k.jpg | `2008067c94e57efcc5365f6f303d22ac` | 741489 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_diff_1k.jpg | `1ab41940ad90d0b543730e4fba0bb01e` | 869247 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_disp_1k.jpg | `234494092cb3c8a111358d32cef904db` | 206410 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_01/marble_cliff_01_nor_gl_1k.jpg | `4e7f6ffcd7839f0e33256f572d040692` | 870866 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_01/marble_cliff_01_arm_2k.jpg | `adf517fc80ea5d1067c8a31774e086bd` | 2566473 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_01/marble_cliff_01_diff_2k.jpg | `d280c84d1623875c2fb5f269d9e85d26` | 3013368 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_01/marble_cliff_01_disp_2k.jpg | `8c3ab0274b2a2ff293f8dfaacb1659c9` | 629846 | CC0 1.0 |
+| marble_cliff_01 | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_01/marble_cliff_01_nor_gl_2k.jpg | `d0dff0d1d8965df58312f0ca564a4c37` | 2660079 | CC0 1.0 |
 | rocky_trail | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_trail/rocky_trail_arm_1k.jpg | `fb9fdd5a66762bfc2c0c82ccb8d34088` | 1085984 | CC0 1.0 |
 | rocky_trail | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_trail/rocky_trail_diff_1k.jpg | `f515d1f026fe4a022d5c182f191d60dc` | 1076180 | CC0 1.0 |
 | rocky_trail | Poly Haven | https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_trail/rocky_trail_disp_1k.jpg | `9eda48b670ca4997d9c8694010929b96` | 418491 | CC0 1.0 |

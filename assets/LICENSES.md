@@ -25,6 +25,10 @@ Every file under `public/assets/` except `car/` comes from the CC0 sources below
 | leaves_forest_ground | Poly Haven | https://polyhaven.com/a/leaves_forest_ground | CC0 1.0 |
 | tree_stump_01 | Poly Haven | https://polyhaven.com/a/tree_stump_01 | CC0 1.0 |
 | the_sky_is_on_fire (sky dome and lighting, by Greg Zaal) | Poly Haven | https://polyhaven.com/a/the_sky_is_on_fire | CC0 1.0 |
+| kloofendal_48d_partly_cloudy_puresky (sky dome and lighting, by Greg Zaal, Jarod Guest) | Poly Haven | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky | CC0 1.0 |
+| syferfontein_6d_clear_puresky (sky dome and lighting, by Greg Zaal, Jarod Guest) | Poly Haven | https://polyhaven.com/a/syferfontein_6d_clear_puresky | CC0 1.0 |
+| overcast_soil_puresky (sky dome and lighting, by Sergej Majboroda, Jarod Guest) | Poly Haven | https://polyhaven.com/a/overcast_soil_puresky | CC0 1.0 |
+| qwantani_moonrise_puresky (sky dome and lighting, by Greg Zaal, Jarod Guest) | Poly Haven | https://polyhaven.com/a/qwantani_moonrise_puresky | CC0 1.0 |
 
 ## Source files (as downloaded)
 
@@ -111,6 +115,9 @@ md5 is of the downloaded file. Poly Haven files were verified against the md5 pu
 | forrest_ground_03 | needle litter under the conifers | Rob Tuytel | https://polyhaven.com/a/forrest_ground_03 | CC0 |
 | aerial_rocks_02 | rock, scree and steep ground | Rob Tuytel | https://polyhaven.com/a/aerial_rocks_02 | CC0 |
 | asphalt_02 | the road | Rob Tuytel | https://polyhaven.com/a/asphalt_02 | CC0 |
+| v4 HQ DETAIL: Fishing Village on Italian Riviera (route/village.glb, route/village/) | the villages on the shore | omnidirectional | https://sketchfab.com/3d-models/86839f00d8c145e9b147dbd05ac187e2 (Objaverse mirror) | by |
+| Sailboat 1 (route/boats.glb, route/boats/) | the sloops | masterjack20 | https://sketchfab.com/3d-models/048ca9ab42b0453ab344a0691fbd5058 (Objaverse mirror) | by |
+| Old Rowboat (route/boats.glb, route/boats/) | the rowing boats | TooManyDemons | https://sketchfab.com/3d-models/9922d5678af84adeb1c9b479856446ca (Objaverse mirror) | by |
 <!-- route:end -->
 
 <!-- flora:begin -->
@@ -163,3 +170,68 @@ Prepared by `scripts/assets/flora-build.mjs` from the sources below (fetched by 
 | Tree Stump 02 | Rob Tuytel | https://polyhaven.com/a/tree_stump_02 | CC0-1.0 | stump-b |
 | Weed Plant 02 | Rob Tuytel, Rico Cilliers | https://polyhaven.com/a/weed_plant_02 | CC0-1.0 | weeds |
 <!-- flora:end -->
+
+## Traffic (public/assets/traffic)
+
+Prepared by scripts/traffic/prep_traffic.py from the files of the asset plan (work/scout/asset-plan.json, keys traffic-*), fetched from the Objaverse mirror on Hugging Face.
+
+| Asset | Author | Page | Licence tag as found | File |
+|---|---|---|---|---|
+| Fiat Punto mk2 - Low poly model | Daniel Zhabotinsky | https://sketchfab.com/3d-models/f57b9138ff96450e8d359304b15fc3de | by | hatch.glb |
+| Audi A4 B5.5 Avant | Tomaso | https://sketchfab.com/3d-models/2f6aea1435bd4ad093146c019c8e0fb6 | by | estate.glb |
+| (Low-poly) BMW E34 (free download) | KrStolorz | https://sketchfab.com/3d-models/1baa016f2c814cd7ace8ea86a927fa4a | by | saloon.glb |
+| 2014 Fiat Ducato | razor24 | https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01 | by | van.glb |
+| Range Rover Evoque | minghauLoh | https://sketchfab.com/3d-models/e0bb09118ab84fe0a0530bd0df2fd74a | by | suv.glb |
+
+<!-- verge:begin -->
+## Road surface and verge (verge lane: src/route/materials/road-material.ts, src/dressing)
+
+Packed by scripts/dressing/pack_road.py from the files in work/assets-src/ (downloaded by the asset scout).
+
+| Asset | Used for | Author | Source | Licence tag |
+|---|---|---|---|---|
+| asphalt_track (dressing/road/road_detail_nr_*) | the road's close detail layer: fine aggregate | Dimitrios Savva | https://polyhaven.com/a/asphalt_track | CC0 |
+| aerial_asphalt_01 (dressing/road/road_macro_*) | the road's 30 m stains, scuffs and seams | Rob Tuytel | https://polyhaven.com/a/aerial_asphalt_01 | CC0 |
+| RoadLines007 (dressing/road/road_lines_opacity_*) | worn, chipped paint on the lines | ambientCG (Lennart Demes) | https://ambientcg.com/a/RoadLines007 | CC0 |
+| Gravel040 (dressing/textures/gravel_040) | gravel shoulders and the verge strip | ambientCG (Lennart Demes) | https://ambientcg.com/a/Gravel040 | CC0 |
+<!-- verge:end -->
+
+<!-- roadside:begin -->
+## Roadside: houses, farms, the hamlet, props (roadside lane: public/assets/roadside, src/route/roadside)
+
+Prepared by scripts/roadside/prep_roadside.py (Blender: scaled, turned, multi-material models baked into one atlas
+with a window mask, far levels made) from files fetched from the Objaverse 1.0 mirror on Hugging Face
+(work/roadside/dl/<uid>/, work/scout/models/dl/<uid>/) and from Poly Haven (work/roadside/ph/, work/roadside/ph-tex/).
+
+| Asset | Author | Page | Licence tag as found | File |
+|---|---|---|---|---|
+| Alpine Chalet house | Gerhald | https://sketchfab.com/3d-models/2ac40506a2d74e60be6e9df6657a6367 | by | roadside/chalet.glb |
+| European House #1 | Satik64 | https://sketchfab.com/3d-models/a81c9bcf068f47ccb737bead5fac3e0d | by | roadside/house-a.glb |
+| European House #2 | Satik64 | https://sketchfab.com/3d-models/c44f6b63ce494780856947d6c337aa0d | by | roadside/house-b.glb |
+| European House #3 | Satik64 | https://sketchfab.com/3d-models/ebdc29841f4d4b1fbc3d63c841a0a48a | by | roadside/house-c.glb |
+| House | SpatialNeglect | https://sketchfab.com/3d-models/e70c4aebc911429ba9a894b38146892c | by | roadside/house-d.glb |
+| Barn with mini-shop (old age) | Dorin.Stoica | https://sketchfab.com/3d-models/5e59322d38d445ada354967ef5932abf | by | roadside/barn.glb |
+| St. Guevroc Chapel | Loïc Norgeot | https://sketchfab.com/3d-models/bb4098bdeec84cfbaf0476540662dd37 | by | roadside/chapel.glb |
+| Kapelle | noe-3d.at | https://sketchfab.com/3d-models/47027db9cda04e6dac356ed171928b36 | by-nc | roadside/kapelle.glb |
+| Wooden Lake House | bilgehan.korkmaz | https://sketchfab.com/3d-models/c9abdda79db9485ab50ae35a92d1ce6a | by | roadside/boathouse.glb |
+| Old pier (Game ready) | PT34 | https://sketchfab.com/3d-models/3c21842960a74452a13609a584f38762 | by | roadside/jetty.glb |
+| Soviet bus stop | Lordies | https://sketchfab.com/3d-models/ffcf2f95eb1f4005a6e7555c2b6739c3 | by | roadside/busstop.glb |
+| Street Lamp | bez_glaza | https://sketchfab.com/3d-models/6881aa1e84b047d79860fa9297e05e22 | by | roadside/lamp.glb |
+| Electrical Powerline Pole (Free Asset) | tiedtke | https://sketchfab.com/3d-models/001a960897dd46c9a6a439e5fb1167f8 | by | roadside/pole.glb (wires drawn by the game) |
+| Mossy Stone Wall | Danylo Tyupa | https://sketchfab.com/3d-models/238c2af61ece44d5869a766d13764bfa | by | roadside/wall.glb |
+| Wooden Old Fence | BytesCrafter | https://sketchfab.com/3d-models/1f4b998025224824a2a63875baad08a8 | by | roadside/fence.glb |
+| Wooden gate | adam127 | https://sketchfab.com/3d-models/b8fa672cbd60481fad6be5b686d77d0f | by | roadside/gate.glb |
+| Tractor | selfie 3D scan | https://sketchfab.com/3d-models/1b258bcc01bf4ed0935ef73e80442c30 | by | roadside/tractor.glb |
+| Hay Bales | FrodoUndead | https://sketchfab.com/3d-models/6b775049e57e4d9da87977905493ebfb | by | roadside/hay.glb |
+| Wooden Bench | Ahmad Azizi | https://sketchfab.com/3d-models/6eef6bec8b4b41e680082690e19b221f | by | roadside/bench.glb |
+| French Picnic Bench | Inditrion Dradnon | https://sketchfab.com/3d-models/6856c37e6f88401f8d5c689428e536e3 | by | roadside/picnic.glb |
+| White outdoor Umbrella | Ngo.Phuoc.Truong | https://sketchfab.com/3d-models/d6c9705a4f8e421ea473196ab9910088 | by | roadside/parasol.glb |
+| Wayside shrine "Pensive Christ" | Virtual Museums of Małopolska | https://sketchfab.com/3d-models/34804b9ead4c46aea0cc33c07ee59824 | cc0 | roadside/shrine.glb |
+| Wheelie bin | 1-3D.com | https://sketchfab.com/3d-models/81e273d7b3fe438a89a7a25dd0903b07 | by-sa | roadside/bin.glb |
+| plastic_monobloc_chair_01 | Kuutti Siitonen | https://polyhaven.com/a/plastic_monobloc_chair_01 | CC0 | roadside/chair.glb |
+| WoodenTable_02 | Fran Calvente | https://polyhaven.com/a/WoodenTable_02 | CC0 | roadside/table.glb |
+| planter_box_01 | James Ray Cock | https://polyhaven.com/a/planter_box_01 | CC0 | roadside/planter.glb |
+| potted_plant_04 | James Ray Cock | https://polyhaven.com/a/potted_plant_04 | CC0 | roadside/potplant.glb |
+| cobblestone_square | Rob Tuytel | https://polyhaven.com/a/cobblestone_square | CC0 | roadside/tex/cobble_*.webp |
+| leafy_grass | Charlotte Baglioni | https://polyhaven.com/a/leafy_grass | CC0 | roadside/tex/lawn_*.webp |
+<!-- roadside:end -->

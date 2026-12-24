@@ -1,0 +1,264 @@
+{
+ "note": "written by scripts/traffic/prep_traffic.py; glTF frame +X forward, +Y up, +Z right, origin on the ground under mid-wheelbase",
+ "vehicles": {
+  "estate": {
+   "file": "estate.glb",
+   "bytes": 597400,
+   "lengthM": 4.48,
+   "widthM": 1.842,
+   "heightM": 1.682,
+   "frontM": 2.211,
+   "rearM": 2.269,
+   "wheelbaseM": 2.617,
+   "trackM": 1.494,
+   "wheelRadiusM": 0.318,
+   "hubs": {
+    "FL": [
+     1.3085,
+     0.318,
+     -0.7469
+    ],
+    "FR": [
+     1.3085,
+     0.318,
+     0.7469
+    ],
+    "RL": [
+     -1.3085,
+     0.318,
+     -0.7469
+    ],
+    "RR": [
+     -1.3085,
+     0.318,
+     0.7469
+    ]
+   },
+   "paintRef": [
+    0.047,
+    0.094,
+    0.22
+   ],
+   "paintMask": "estate-paint-mask.png",
+   "massKg": 1450,
+   "triangles": {
+    "paint": 11141,
+    "trim": 6304,
+    "glass": 1405,
+    "keep": 2586,
+    "wheel": 1376,
+    "lamp_0": 143,
+    "far": 1420
+   },
+   "lamps": [
+    "lamp_0"
+   ],
+   "provenance": "Audi A4 B5.5 Avant | Tomaso | https://sketchfab.com/3d-models/2f6aea1435bd4ad093146c019c8e0fb6 | by"
+  },
+  "hatch": {
+   "file": "hatch.glb",
+   "bytes": 254404,
+   "lengthM": 3.85,
+   "widthM": 1.783,
+   "heightM": 1.422,
+   "frontM": 1.969,
+   "rearM": 1.881,
+   "wheelbaseM": 2.434,
+   "trackM": 1.487,
+   "wheelRadiusM": 0.289,
+   "hubs": {
+    "FL": [
+     1.2172,
+     0.2885,
+     -0.7435
+    ],
+    "FR": [
+     1.2172,
+     0.2885,
+     0.7435
+    ],
+    "RL": [
+     -1.2172,
+     0.2885,
+     -0.7338
+    ],
+    "RR": [
+     -1.2172,
+     0.2885,
+     0.7338
+    ]
+   },
+   "paintRef": null,
+   "paintMask": null,
+   "massKg": 1060,
+   "triangles": {
+    "paint": 2404,
+    "trim": 4079,
+    "glass": 432,
+    "wheel": 1416,
+    "lamp_0": 152,
+    "lamp_1": 420,
+    "far": 1421
+   },
+   "lamps": [
+    "lamp_0",
+    "lamp_1"
+   ],
+   "provenance": "Fiat Punto mk2 - Low poly model | Daniel Zhabotinsky | https://sketchfab.com/3d-models/f57b9138ff96450e8d359304b15fc3de | by"
+  },
+  "saloon": {
+   "file": "saloon.glb",
+   "bytes": 453208,
+   "lengthM": 4.72,
+   "widthM": 1.879,
+   "heightM": 1.424,
+   "frontM": 2.221,
+   "rearM": 2.499,
+   "wheelbaseM": 2.767,
+   "trackM": 1.468,
+   "wheelRadiusM": 0.324,
+   "hubs": {
+    "FL": [
+     1.3834,
+     0.3242,
+     -0.734
+    ],
+    "FR": [
+     1.3834,
+     0.3242,
+     0.734
+    ],
+    "RL": [
+     -1.3834,
+     0.3242,
+     -0.734
+    ],
+    "RR": [
+     -1.3834,
+     0.3242,
+     0.734
+    ]
+   },
+   "paintRef": null,
+   "paintMask": null,
+   "massKg": 1500,
+   "triangles": {
+    "paint": 6025,
+    "trim": 9810,
+    "chrome": 1016,
+    "glass": 496,
+    "keep": 768,
+    "wheel": 1584,
+    "lamp_0": 674,
+    "far": 1420
+   },
+   "lamps": [
+    "lamp_0"
+   ],
+   "provenance": "(Low-poly) BMW E34 (free download) | KrStolorz | https://sketchfab.com/3d-models/1baa016f2c814cd7ace8ea86a927fa4a | by"
+  },
+  "suv": {
+   "file": "suv.glb",
+   "bytes": 631856,
+   "lengthM": 4.37,
+   "widthM": 2.041,
+   "heightM": 1.656,
+   "frontM": 2.265,
+   "rearM": 2.105,
+   "wheelbaseM": 2.767,
+   "trackM": 1.618,
+   "wheelRadiusM": 0.41,
+   "hubs": {
+    "FL": [
+     1.3833,
+     0.4101,
+     -0.8091
+    ],
+    "FR": [
+     1.3833,
+     0.4101,
+     0.8091
+    ],
+    "RL": [
+     -1.3833,
+     0.4101,
+     -0.8091
+    ],
+    "RR": [
+     -1.3833,
+     0.4101,
+     0.8091
+    ]
+   },
+   "paintRef": [
+    0.36,
+    0.337,
+    0.345
+   ],
+   "paintMask": "suv-paint-mask.png",
+   "massKg": 1700,
+   "triangles": {
+    "paint": 16614,
+    "trim": 1262,
+    "chrome": 4360,
+    "glass": 732,
+    "wheel": 3390,
+    "lamp_0": 2280,
+    "far": 1420
+   },
+   "lamps": [
+    "lamp_0"
+   ],
+   "provenance": "Range Rover Evoque | minghauLoh | https://sketchfab.com/3d-models/e0bb09118ab84fe0a0530bd0df2fd74a | by"
+  },
+  "van": {
+   "file": "van.glb",
+   "bytes": 492528,
+   "lengthM": 4.963,
+   "widthM": 2.489,
+   "heightM": 2.233,
+   "frontM": 2.441,
+   "rearM": 2.522,
+   "wheelbaseM": 2.981,
+   "trackM": 1.783,
+   "wheelRadiusM": 0.352,
+   "hubs": {
+    "FL": [
+     1.4904,
+     0.3522,
+     -0.8916
+    ],
+    "FR": [
+     1.4904,
+     0.3522,
+     0.8916
+    ],
+    "RL": [
+     -1.4904,
+     0.3522,
+     -0.8916
+    ],
+    "RR": [
+     -1.4904,
+     0.3522,
+     0.8916
+    ]
+   },
+   "paintRef": null,
+   "paintMask": null,
+   "massKg": 2050,
+   "triangles": {
+    "paint": 7192,
+    "trim": 16214,
+    "glass": 1204,
+    "wheel": 2516,
+    "lamp_0": 674,
+    "far": 1421
+   },
+   "lamps": [
+    "lamp_0"
+   ],
+   "provenance": "2014 Fiat Ducato | razor24 | https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01 | by"
+  }
+ }
+}

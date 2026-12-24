@@ -1,59 +1,59 @@
 {
   "version": 1,
-  "generated": "2026-12-21T21:42:12.133Z",
+  "generated": "2026-12-23T10:20:47.769Z",
   "owner": "dressing",
   "budget": {
     "firstLoadMaxBytes": 12582912,
     "external": {}
   },
   "textures": {
-    "marble_cliff_03/diff": {
+    "marble_cliff_01/diff": {
       "colorSpace": "srgb",
       "firstLoad": true,
       "owner": "dressing",
       "small": {
-        "url": "textures/marble_cliff_03/marble_cliff_03_diff_1k.webp",
-        "bytes": 215960,
+        "url": "textures/marble_cliff_01/marble_cliff_01_diff_1k.webp",
+        "bytes": 191266,
         "width": 1024,
         "height": 1024
       },
       "large": {
-        "url": "textures/marble_cliff_03/marble_cliff_03_diff_2k.webp",
-        "bytes": 705906,
+        "url": "textures/marble_cliff_01/marble_cliff_01_diff_2k.webp",
+        "bytes": 653628,
         "width": 2048,
         "height": 2048
       }
     },
-    "marble_cliff_03/nor": {
+    "marble_cliff_01/nor": {
       "colorSpace": "linear",
       "firstLoad": true,
       "owner": "dressing",
       "small": {
-        "url": "textures/marble_cliff_03/marble_cliff_03_nor_1k.jpg",
-        "bytes": 313383,
+        "url": "textures/marble_cliff_01/marble_cliff_01_nor_1k.jpg",
+        "bytes": 265218,
         "width": 1024,
         "height": 1024
       },
       "large": {
-        "url": "textures/marble_cliff_03/marble_cliff_03_nor_2k.jpg",
-        "bytes": 996012,
+        "url": "textures/marble_cliff_01/marble_cliff_01_nor_2k.jpg",
+        "bytes": 902363,
         "width": 2048,
         "height": 2048
       }
     },
-    "marble_cliff_03/aoh": {
+    "marble_cliff_01/aoh": {
       "colorSpace": "linear",
       "firstLoad": true,
       "owner": "dressing",
       "small": {
-        "url": "textures/marble_cliff_03/marble_cliff_03_aoh_1k.jpg",
-        "bytes": 65439,
+        "url": "textures/marble_cliff_01/marble_cliff_01_aoh_1k.jpg",
+        "bytes": 52864,
         "width": 512,
         "height": 512
       },
       "large": {
-        "url": "textures/marble_cliff_03/marble_cliff_03_aoh_2k.jpg",
-        "bytes": 188198,
+        "url": "textures/marble_cliff_01/marble_cliff_01_aoh_2k.jpg",
+        "bytes": 148728,
         "width": 1024,
         "height": 1024
       }
@@ -279,57 +279,6 @@
         "height": 2048
       }
     },
-    "gravel_floor_02/diff": {
-      "colorSpace": "srgb",
-      "firstLoad": true,
-      "owner": "dressing",
-      "small": {
-        "url": "textures/gravel_floor_02/gravel_floor_02_diff_1k.webp",
-        "bytes": 424968,
-        "width": 1024,
-        "height": 1024
-      },
-      "large": {
-        "url": "textures/gravel_floor_02/gravel_floor_02_diff_2k.webp",
-        "bytes": 1685646,
-        "width": 2048,
-        "height": 2048
-      }
-    },
-    "gravel_floor_02/nor": {
-      "colorSpace": "linear",
-      "firstLoad": true,
-      "owner": "dressing",
-      "small": {
-        "url": "textures/gravel_floor_02/gravel_floor_02_nor_1k.jpg",
-        "bytes": 804776,
-        "width": 1024,
-        "height": 1024
-      },
-      "large": {
-        "url": "textures/gravel_floor_02/gravel_floor_02_nor_2k.jpg",
-        "bytes": 3369959,
-        "width": 2048,
-        "height": 2048
-      }
-    },
-    "gravel_floor_02/aoh": {
-      "colorSpace": "linear",
-      "firstLoad": true,
-      "owner": "dressing",
-      "small": {
-        "url": "textures/gravel_floor_02/gravel_floor_02_aoh_1k.jpg",
-        "bytes": 152827,
-        "width": 512,
-        "height": 512
-      },
-      "large": {
-        "url": "textures/gravel_floor_02/gravel_floor_02_aoh_2k.jpg",
-        "bytes": 628586,
-        "width": 1024,
-        "height": 1024
-      }
-    },
     "rocky_trail/diff": {
       "colorSpace": "srgb",
       "firstLoad": true,
@@ -432,6 +381,57 @@
         "height": 1024
       }
     },
+    "gravel_040/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/gravel_040/gravel_040_diff_1k.webp",
+        "bytes": 321980,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/gravel_040/gravel_040_diff_2k.webp",
+        "bytes": 1068030,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gravel_040/nor": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/gravel_040/gravel_040_nor_1k.jpg",
+        "bytes": 867342,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "textures/gravel_040/gravel_040_nor_2k.jpg",
+        "bytes": 3005872,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gravel_040/aoh": {
+      "colorSpace": "linear",
+      "firstLoad": true,
+      "owner": "dressing",
+      "small": {
+        "url": "textures/gravel_040/gravel_040_aoh_1k.jpg",
+        "bytes": 110604,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "textures/gravel_040/gravel_040_aoh_2k.jpg",
+        "bytes": 431521,
+        "width": 1024,
+        "height": 1024
+      }
+    },
     "dry_branches_medium_01/diff": {
       "colorSpace": "srgb",
       "firstLoad": true,
@@ -513,15 +513,15 @@
     }
   },
   "tiles": {
-    "marble_cliff_03": 5.75,
+    "marble_cliff_01": 4.3,
     "cliff_side": 1.83,
     "broken_wall": 3,
     "castle_wall_slates": 2.5,
     "large_sandstone_blocks_01": 3,
     "dirty_concrete": 3,
-    "gravel_floor_02": 2,
     "rocky_trail": 2,
-    "dry_decay_leaves": 2
+    "dry_decay_leaves": 2,
+    "gravel_040": 1.8
   },
   "atlas": {
     "foliage": {
@@ -555,6 +555,6 @@
       ]
     }
   },
-  "firstLoadBytes": 7720279,
-  "streamedBytes": 31825628
+  "firstLoadBytes": 7552200,
+  "streamedBytes": 30461463
 }

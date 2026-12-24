@@ -436,6 +436,91 @@
         "height": 2048
       }
     },
+    "road_detail/nr": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "verge",
+      "small": {
+        "url": "dressing/road/road_detail_nr_1k.jpg",
+        "bytes": 747976,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "dressing/road/road_detail_nr_2k.jpg",
+        "bytes": 3313059,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "road_macro/m": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "verge",
+      "small": {
+        "url": "dressing/road/road_macro_512.jpg",
+        "bytes": 174908,
+        "width": 512,
+        "height": 512
+      },
+      "large": {
+        "url": "dressing/road/road_macro_1k.jpg",
+        "bytes": 879426,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "road_lines/opacity": {
+      "colorSpace": "linear",
+      "firstLoad": false,
+      "owner": "verge",
+      "small": {
+        "url": "dressing/road/road_lines_opacity_32.png",
+        "bytes": 27584,
+        "width": 32,
+        "height": 1024
+      },
+      "large": {
+        "url": "dressing/road/road_lines_opacity_64.png",
+        "bytes": 90911,
+        "width": 64,
+        "height": 2048
+      }
+    },
+    "route/village/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "route/village/village_diff_1k.webp",
+        "bytes": 103418,
+        "width": 1024,
+        "height": 1024
+      },
+      "large": {
+        "url": "route/village/village_diff_2k.webp",
+        "bytes": 328348,
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "route/boats/diff": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "route",
+      "small": {
+        "url": "route/boats/boats_diff_512.webp",
+        "bytes": 22146,
+        "width": 512,
+        "height": 256
+      },
+      "large": {
+        "url": "route/boats/boats_diff_1k.webp",
+        "bytes": 66264,
+        "width": 1024,
+        "height": 512
+      }
+    },
     "flora/tex/fir_sapling_medium-branches/c": {
       "colorSpace": "srgb",
       "firstLoad": true,
@@ -2798,6 +2883,74 @@
         "width": 1024,
         "height": 1024
       }
+    },
+    "kloofendal_48d_partly_cloudy_puresky/dome": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "sky/kloofendal_48d_partly_cloudy_puresky_dome_4k.webp",
+        "bytes": 241512,
+        "width": 4096,
+        "height": 1092
+      },
+      "large": {
+        "url": "sky/kloofendal_48d_partly_cloudy_puresky_dome_8k.webp",
+        "bytes": 694870,
+        "width": 8192,
+        "height": 2184
+      }
+    },
+    "syferfontein_6d_clear_puresky/dome": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "sky/syferfontein_6d_clear_puresky_dome_4k.webp",
+        "bytes": 69420,
+        "width": 4096,
+        "height": 1092
+      },
+      "large": {
+        "url": "sky/syferfontein_6d_clear_puresky_dome_8k.webp",
+        "bytes": 263294,
+        "width": 8192,
+        "height": 2184
+      }
+    },
+    "overcast_soil_puresky/dome": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "sky/overcast_soil_puresky_dome_4k.webp",
+        "bytes": 153748,
+        "width": 4096,
+        "height": 1092
+      },
+      "large": {
+        "url": "sky/overcast_soil_puresky_dome_8k.webp",
+        "bytes": 477686,
+        "width": 8192,
+        "height": 2184
+      }
+    },
+    "qwantani_moonrise_puresky/dome": {
+      "colorSpace": "srgb",
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "sky/qwantani_moonrise_puresky_dome_4k.webp",
+        "bytes": 184676,
+        "width": 4096,
+        "height": 1092
+      },
+      "large": {
+        "url": "sky/qwantani_moonrise_puresky_dome_8k.webp",
+        "bytes": 757210,
+        "width": 8192,
+        "height": 2184
+      }
     }
   },
   "hdr": {
@@ -2818,6 +2971,38 @@
       "small": {
         "url": "hdri/the_sky_is_on_fire_1k.hdr",
         "bytes": 1191068
+      }
+    },
+    "kloofendal_48d_partly_cloudy_puresky": {
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "hdri/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+        "bytes": 1281565
+      }
+    },
+    "syferfontein_6d_clear_puresky": {
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "hdri/syferfontein_6d_clear_puresky_1k.hdr",
+        "bytes": 1189446
+      }
+    },
+    "overcast_soil_puresky": {
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "hdri/overcast_soil_puresky_1k.hdr",
+        "bytes": 1347517
+      }
+    },
+    "qwantani_moonrise_puresky": {
+      "firstLoad": false,
+      "owner": "render",
+      "small": {
+        "url": "hdri/qwantani_moonrise_puresky_1k.hdr",
+        "bytes": 1467158
       }
     }
   },
@@ -3397,7 +3582,7 @@
     }
   },
   "firstLoadBytes": 21187918,
-  "streamedBytes": 101741458,
+  "streamedBytes": 104329130,
   "flora": {
     "firstLoadBytes": 13435944,
     "meshBytes": 6645476,
